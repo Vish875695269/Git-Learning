@@ -5,3 +5,7 @@ const login = "Login page added";
 
 const footer = "footer added in our website";
 console.log(footer);
+
+const payment = "UPI integrated";
+console.log(payment);
+
