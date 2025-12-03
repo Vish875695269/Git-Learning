@@ -9,3 +9,4 @@ console.log(footer);
 const payment = "UPI integrated";
 console.log(payment);
 
+console.log("Latest update");
